@@ -1,0 +1,52 @@
+name: m_one_todos_task
+description: "A new Flutter project."
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.9.0 <4.0.0'
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+
+  cupertino_icons: ^1.0.8
+  path_provider: ^2.1.4
+  flutter_bloc: ^8.1.6
+  bloc: ^8.1.1
+  equatable: ^2.0.7
+  uuid: ^4.5.1
+  json_annotation: ^4.6.0
+  meta: ^1.8.0
+  rxdart: ^0.28.0
+  shared_preferences: ^2.0.0
+  auto_route: ^10.2.0
+  get_it: ^8.2.0
+  animated_theme_switcher: ^2.0.10
+  provider: ^6.1.5+1
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+
+  flutter_lints: ^5.0.0
+  build_runner: ^2.4.11
+  bloc_lint: ^0.3.0
+  json_serializable: ^6.3.1
+  auto_route_generator: ^10.2.5
+
+
+
+flutter:
+
+
+  uses-material-design: true
+
+
+  assets:
+    - assets/icons/icons-clipboard-list.png
+    - assets/icons/icons-statistic.png
